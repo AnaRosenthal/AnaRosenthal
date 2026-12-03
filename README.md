@@ -25,7 +25,7 @@ A reproducible Nextflow pipeline for polygenic risk score calculation from genot
 
 ### Connect
 
-[LinkedIn](linkedin.com/in/ana-rosenthal-arensburg-3098a2291)
+[LinkedIn](https://www.linkedin.com/in/ana-rosenthal-arensburg-3098a2291/)
 
 <!--
 **AnaRosenthal/AnaRosenthal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
